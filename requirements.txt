@@ -1,0 +1,7 @@
+comtypes
+tqdm
+pywin32
+pyinstaller
+tkinterdnd2
+pymupdf
+Pillow
